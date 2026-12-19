@@ -105,3 +105,11 @@
 <p align="center">
   <a href="mailto:6200rahulkumar@gmail.com"><img src="https://img.shields.io/badge/Email-me-f2b440?style=flat-square&logo=gmail&logoColor=white" alt="Email me"></a>
 </p>
+
+<h2 align="center">Away from the keyboard</h2>
+
+<p align="center">
+  <img src="assets/hobbies.svg" width="100%" alt="Away from the keyboard: art, cooking, anime, comics, tech gadgets, tech experiments, LLMs, law, business research, science, astronomy, travel, mountains, temples and the gym, drawn as one desk by a night window">
+</p>
+
+<p align="center"><sub>art · cooking · anime · comics · tech gadgets · tech experiments · LLMs · law · business research<br>science · astronomy · travel · mountains · temples · gym</sub></p>
