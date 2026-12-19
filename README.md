@@ -92,7 +92,7 @@
 </p>
 <p align="center">
   <img src="assets/hardware.svg" width="49%" alt="Server build: processor, memory, NVMe drive and power supply, each chosen by hand">
-  <img src="assets/provisioning.svg" width="49%" alt="Provisioning: Linux and Docker on bare metal behind a default-deny firewall, open only to public traffic over TLS, internal apps through Access and admin through Tailscale">
+  <img src="assets/provisioning.svg" width="49%" alt="Provisioning: Linux and Docker on bare metal behind a default-deny firewall, open only to public traffic over TLS, internal apps through Access and admin through Tailscale, with about 99.9% uptime a month">
 </p>
 
 <h2 align="center">GitHub stats</h2>
