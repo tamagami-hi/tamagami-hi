@@ -31,7 +31,7 @@
   <rect class="cur" x="420" y="78" width="4" height="50" fill="#f2b440"/>
   <path d="M66 140 C160 132 290 146 404 136" fill="none" stroke="#f2b440" stroke-width="3" stroke-linecap="round" filter="url(#sk)"/>
   <text class="m" x="66" y="182" font-size="20" fill="#8b9bb0">architecture · data pipelines · agent workflows</text>
-  <text class="t" x="66" y="222" font-size="18" fill="#8b9bb0">The drawing comes first. The code follows it.</text>
+  <text class="t" x="66" y="222" font-size="18" fill="#8b9bb0">From architecture and data design to systems in production.</text>
   <rect x="660" y="34" width="500" height="212" rx="10" fill="url(#grid)" stroke="#1f2a37"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <g filter="url(#sk)" stroke="#e6edf3" stroke-width="2">
