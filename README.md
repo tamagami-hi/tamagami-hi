@@ -32,7 +32,7 @@
   <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"></a>
   <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"></a>
   <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"></a>
-  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
 </p>
 
 <h2 align="center">What I do</h2>
