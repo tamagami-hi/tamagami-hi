@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Provisioning: closed by default</title>
+  <desc id="d">A server stack from bare metal up: Linux with Docker, then internal and public apps. A default-deny firewall stands in front of it with three openings: public traffic over TLS, internal apps through Cloudflare Access and administration through Tailscale. Everything else is blocked.</desc>
+  <defs>
+    <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="41" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="318" rx="14" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <text class="m" x="24" y="38" font-size="14" font-weight="700" letter-spacing="2" fill="#8b9bb0">10 / PROVISIONING</text>
+  <path d="M24 50H456" stroke="#263241" stroke-width="1.5"/>
+  <g filter="url(#sk)" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="24" y="72" width="206" height="30" rx="6" fill="#f2b44018" stroke="#f2b440"/>
+    <rect x="24" y="108" width="206" height="30" rx="6" fill="#b392f018" stroke="#b392f0"/>
+    <rect x="24" y="144" width="206" height="30" rx="6" fill="#6cb6ff18" stroke="#6cb6ff"/>
+    <rect x="24" y="180" width="206" height="30" rx="6" fill="#3a4757" stroke="#8b9bb0"/>
+    <path d="M262 66V78M262 92V118M262 132V158M262 172V214" stroke="#f26d6d" stroke-width="5" stroke-linecap="round"/>
+    <rect x="300" y="72" width="156" height="26" rx="13" fill="none" stroke="#f2b440"/>
+    <rect x="300" y="112" width="156" height="26" rx="13" fill="none" stroke="#b392f0"/>
+    <rect x="300" y="152" width="156" height="26" rx="13" fill="none" stroke="#6cb6ff"/>
+    <rect x="300" y="190" width="156" height="26" rx="13" fill="none" stroke="#f26d6d" stroke-dasharray="5 4"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M298 85H236" stroke="#f2b440"/><path d="M243 79L235 85L243 91" stroke="#f2b440"/>
+      <path d="M298 125H236" stroke="#b392f0"/><path d="M243 119L235 125L243 131" stroke="#b392f0"/>
+      <path d="M298 165H236" stroke="#6cb6ff"/><path d="M243 159L235 165L243 171" stroke="#6cb6ff"/>
+      <path d="M298 203H272" stroke="#f26d6d" stroke-dasharray="4 4"/>
+    </g>
+  </g>
+  <path d="M266 197L278 209M278 197L266 209" stroke="#f26d6d" stroke-width="2.6" stroke-linecap="round"/>
+  <circle r="3.5" fill="#f2b440"><animateMotion dur="2.4s" repeatCount="indefinite" path="M298 85H236"/></circle>
+  <circle r="3.5" fill="#b392f0"><animateMotion dur="2.4s" begin=".8s" repeatCount="indefinite" path="M298 125H236"/></circle>
+  <circle r="3.5" fill="#6cb6ff"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M298 165H236"/></circle>
+  <g class="m" font-size="13" text-anchor="middle">
+    <text x="127" y="92" fill="#f2b440">public apps</text>
+    <text x="127" y="128" fill="#b392f0">internal apps</text>
+    <text x="127" y="164" fill="#6cb6ff">Linux · Docker</text>
+    <text x="127" y="200" fill="#e6edf3">bare metal</text>
+  </g>
+  <g class="m" font-size="12" text-anchor="middle">
+    <text x="378" y="89" fill="#f2b440">public · TLS</text>
+    <text x="378" y="129" fill="#b392f0">internal · Access</text>
+    <text x="378" y="169" fill="#6cb6ff">admin · Tailscale</text>
+    <text x="378" y="207" fill="#f26d6d">everything else</text>
+    <text x="262" y="62" fill="#f26d6d" font-size="11">default deny</text>
+  </g>
+  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Closed by default.</text>
+  <text class="t" x="24" y="294" font-size="16" fill="#8b9bb0">Provisioning · Linux, firewall, tunnels, Docker</text>
+</svg>

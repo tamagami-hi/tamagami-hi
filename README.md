@@ -90,6 +90,10 @@
   <img src="assets/ml.svg" width="49%" alt="Exit models: labels from my own exit rule only teach imitation, and a later profit peak is not known at decision time; data split in time order">
   <img src="assets/inference.svg" width="49%" alt="Inference with OpenVINO from Rust: one request at a time for latency, four in flight for throughput">
 </p>
+<p align="center">
+  <img src="assets/hardware.svg" width="49%" alt="Server build: processor, memory, NVMe drive and power supply, each chosen by hand">
+  <img src="assets/provisioning.svg" width="49%" alt="Provisioning: Linux and Docker on bare metal behind a default-deny firewall, open only to public traffic over TLS, internal apps through Access and admin through Tailscale">
+</p>
 
 <h2 align="center">GitHub stats</h2>
 

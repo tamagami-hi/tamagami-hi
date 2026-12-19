@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Server build: picked part by part</title>
+  <desc id="d">A server motherboard with its parts arriving: the processor into the socket, memory into the slots, an NVMe drive into its slot and a power supply beside it, each chosen by hand.</desc>
+  <defs>
+    <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="37" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .lead{stroke-dasharray:5 5;animation:lead 1.4s linear infinite}
+      .fan{transform-origin:412px 182px;animation:fan 1.2s linear infinite}
+      @keyframes lead{to{stroke-dashoffset:-20}}
+      @keyframes fan{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){.lead,.fan{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="318" rx="14" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <text class="m" x="24" y="38" font-size="14" font-weight="700" letter-spacing="2" fill="#8b9bb0">09 / HARDWARE</text>
+  <path d="M24 50H456" stroke="#263241" stroke-width="1.5"/>
+  <g filter="url(#sk)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="150" y="68" width="180" height="152" rx="8" fill="#0d131b" stroke="#e6edf3" stroke-width="2"/>
+    <rect x="176" y="92" width="56" height="56" rx="4" fill="none" stroke="#3a4757" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <g fill="none" stroke="#3a4757" stroke-width="1.6">
+      <rect x="258" y="82" width="8" height="70" rx="2"/><rect x="272" y="82" width="8" height="70" rx="2"/>
+      <rect x="286" y="82" width="8" height="70" rx="2"/><rect x="300" y="82" width="8" height="70" rx="2"/>
+      <rect x="168" y="190" width="90" height="10" rx="2"/>
+      <rect x="168" y="166" width="140" height="8" rx="2"/>
+    </g>
+    <g fill="none" stroke="#8b9bb0" stroke-width="1.2" opacity="0.7">
+      <path d="M232 120H258M204 148V166M258 195H300V176"/>
+    </g>
+    <rect x="34" y="84" width="58" height="58" rx="4" fill="#6cb6ff22" stroke="#6cb6ff" stroke-width="2"/>
+    <rect x="48" y="98" width="30" height="30" rx="2" fill="#6cb6ff55" stroke="#6cb6ff" stroke-width="1.4"/>
+    <path d="M40 84V78M52 84V78M64 84V78M76 84V78M88 84V78M40 142V148M52 142V148M64 142V148M76 142V148M88 142V148" stroke="#6cb6ff" stroke-width="1.6"/>
+    <rect x="352" y="72" width="100" height="16" rx="2" fill="#56d36433" stroke="#56d364" stroke-width="1.8"/>
+    <rect x="352" y="96" width="100" height="16" rx="2" fill="#56d36433" stroke="#56d364" stroke-width="1.8"/>
+    <g fill="#56d364" opacity="0.8">
+      <rect x="360" y="76" width="12" height="8"/><rect x="378" y="76" width="12" height="8"/><rect x="396" y="76" width="12" height="8"/><rect x="414" y="76" width="12" height="8"/><rect x="432" y="76" width="12" height="8"/>
+      <rect x="360" y="100" width="12" height="8"/><rect x="378" y="100" width="12" height="8"/><rect x="396" y="100" width="12" height="8"/><rect x="414" y="100" width="12" height="8"/><rect x="432" y="100" width="12" height="8"/>
+    </g>
+    <rect x="30" y="186" width="96" height="16" rx="3" fill="#b392f033" stroke="#b392f0" stroke-width="1.8"/>
+    <rect x="40" y="190" width="22" height="8" fill="#b392f0" opacity="0.8"/><rect x="68" y="190" width="22" height="8" fill="#b392f0" opacity="0.8"/>
+    <rect x="356" y="150" width="96" height="66" rx="6" fill="#f2b44022" stroke="#f2b440" stroke-width="1.8"/>
+    <circle cx="412" cy="182" r="22" fill="none" stroke="#f2b440" stroke-width="1.6"/>
+  </g>
+  <g class="fan" fill="none" stroke="#f2b440" stroke-width="1.6" stroke-linecap="round">
+    <path d="M412 182C412 170 420 166 426 170M412 182C424 182 428 190 424 196M412 182C412 194 404 198 398 194M412 182C400 182 396 174 400 168"/>
+  </g>
+  <g fill="none" stroke-width="1.8" stroke-linecap="round">
+    <path class="lead" d="M94 114H172" stroke="#6cb6ff"/>
+    <path class="lead" d="M350 92C330 92 320 96 312 104" stroke="#56d364"/>
+    <path class="lead" d="M128 194H164" stroke="#b392f0"/>
+    <path class="lead" d="M354 186H334" stroke="#f2b440"/>
+  </g>
+  <g class="m" font-size="12">
+    <text x="63" y="166" fill="#6cb6ff" text-anchor="middle">CPU</text>
+    <text x="402" y="128" fill="#56d364" text-anchor="middle">RAM</text>
+    <text x="78" y="220" fill="#b392f0" text-anchor="middle">NVMe</text>
+    <text x="404" y="232" fill="#f2b440" text-anchor="middle">PSU</text>
+  </g>
+  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Picked part by part.</text>
+  <text class="t" x="24" y="294" font-size="16" fill="#8b9bb0">Server build · every component chosen by hand</text>
+</svg>
