@@ -1,48 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t d">
   <title id="t">Rahul Kumar</title>
-  <desc id="d">Rust engineer for market data, backtesting and execution. A sketched candlestick chart with a pencil.</desc>
+  <desc id="d">System designer, Rust developer and AI workflow engineer. A hand-drawn architecture blueprint: web and Android clients, an API, an engine, a queue and PostgreSQL, with a pencil and a note about the next version.</desc>
   <defs>
     <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
       <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="sk2" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="21" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M20 0H0V20" fill="none" stroke="#1b2633" stroke-width="1"/>
     </pattern>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#e6edf3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
     <style>
       .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
       .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
-      .ink{fill:none;stroke-linecap:round;stroke-linejoin:round}
       .cur{animation:blink 1.1s steps(1) infinite}
-      .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.5s ease-out .3s forwards}
+      .flow{stroke-dasharray:6 6;animation:flow 1.4s linear infinite}
       @keyframes blink{50%{opacity:0}}
-      @keyframes draw{to{stroke-dashoffset:0}}
-      @media (prefers-reduced-motion:reduce){.cur,.draw{animation:none;stroke-dashoffset:0}}
+      @keyframes flow{to{stroke-dashoffset:-24}}
+      @media (prefers-reduced-motion:reduce){.cur,.flow{animation:none}}
     </style>
   </defs>
   <rect x="1" y="1" width="1198" height="278" rx="18" fill="#111821" stroke="#263241" stroke-width="1.5"/>
   <text class="t" x="64" y="122" font-size="58" font-weight="700" fill="#e6edf3">Rahul Kumar</text>
   <rect class="cur" x="420" y="78" width="4" height="50" fill="#f2b440"/>
-  <path class="ink" d="M66 140 C160 132 290 146 404 136" stroke="#f2b440" stroke-width="3" filter="url(#sk)"/>
-  <text class="m" x="66" y="182" font-size="20" fill="#8b9bb0">rust · market data · backtesting · execution</text>
-  <text class="t" x="66" y="222" font-size="18" fill="#8b9bb0">I draw what the data can, and cannot, tell us.</text>
+  <path d="M66 140 C160 132 290 146 404 136" fill="none" stroke="#f2b440" stroke-width="3" stroke-linecap="round" filter="url(#sk)"/>
+  <text class="m" x="66" y="182" font-size="20" fill="#8b9bb0">system design · rust · ai workflows</text>
+  <text class="t" x="66" y="222" font-size="18" fill="#8b9bb0">The drawing comes first. The code follows it.</text>
   <rect x="660" y="34" width="500" height="212" rx="10" fill="url(#grid)" stroke="#1f2a37"/>
-  <g class="ink" stroke-width="2.2" filter="url(#sk)">
-    <g stroke="#56d364">
-      <path d="M700 150V212M740 128V190M840 118V190M890 92V160M990 70V140M1040 60V132"/>
-      <rect x="690" y="165" width="20" height="33" rx="2"/><rect x="730" y="140" width="20" height="32" rx="2"/>
-      <rect x="830" y="130" width="20" height="38" rx="2"/><rect x="880" y="102" width="20" height="38" rx="2"/>
-      <rect x="980" y="82" width="20" height="28" rx="2"/><rect x="1030" y="72" width="20" height="32" rx="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g filter="url(#sk)" stroke="#e6edf3" stroke-width="2">
+      <rect x="684" y="62" width="128" height="44" rx="8"/>
+      <rect x="868" y="62" width="92" height="44" rx="8"/>
+      <rect x="1016" y="62" width="116" height="44" rx="8" stroke="#6cb6ff"/>
+      <rect x="1016" y="164" width="116" height="44" rx="8"/>
+      <path d="M882 160C882 151 946 151 946 160V200C946 209 882 209 882 200Z M882 160C882 169 946 169 946 160"/>
     </g>
-    <g stroke="#f26d6d">
-      <path d="M790 110V176M940 80V150M1090 74V150"/>
-      <rect x="780" y="122" width="20" height="28" rx="2"/><rect x="930" y="96" width="20" height="32" rx="2"/>
-      <rect x="1080" y="90" width="20" height="34" rx="2"/>
+    <g filter="url(#sk2)" stroke="#e6edf3" stroke-width="1" opacity="0.45">
+      <rect x="686" y="64" width="128" height="44" rx="8"/>
+      <rect x="870" y="64" width="92" height="44" rx="8"/>
+      <rect x="1018" y="64" width="116" height="44" rx="8"/>
+      <rect x="1018" y="166" width="116" height="44" rx="8"/>
     </g>
-    <path class="draw" d="M690 196 C760 170 800 150 850 148 S940 112 990 98 S1070 80 1110 96" stroke="#6cb6ff" stroke-width="2.4" stroke-dasharray="6 7"/>
+    <g stroke="#e6edf3" stroke-width="1.8" filter="url(#sk)">
+      <path class="flow" d="M814 84H860" marker-end="url(#ah)"/>
+      <path class="flow" d="M962 84H1008" marker-end="url(#ah)"/>
+      <path class="flow" d="M914 108V146" marker-end="url(#ah)"/>
+      <path class="flow" d="M1074 108V156" marker-end="url(#ah)"/>
+    </g>
+    <path d="M1000 54C1058 36 1150 46 1148 86C1146 124 1050 126 1004 114C976 106 980 66 1000 54Z" stroke="#f2b440" stroke-width="1.8" filter="url(#sk2)"/>
   </g>
-  <text class="t" x="905" y="66" font-size="26" font-weight="700" fill="#f2b440" text-anchor="middle">?</text>
-  <g transform="translate(1068 236) rotate(-32)" filter="url(#sk)">
+  <g class="m" font-size="14" text-anchor="middle">
+    <text x="748" y="89" fill="#e6edf3">web · android</text>
+    <text x="914" y="89" fill="#e6edf3">API</text>
+    <text x="1074" y="89" fill="#6cb6ff">engine</text>
+    <text x="1074" y="191" fill="#e6edf3">queue</text>
+    <text x="914" y="228" fill="#8b9bb0" font-size="12">postgres</text>
+  </g>
+  <text class="t" x="1100" y="146" font-size="15" font-style="italic" fill="#f2b440" text-anchor="middle">v2: split?</text>
+  <g transform="translate(748 214) rotate(-24)" filter="url(#sk)">
     <rect x="0" y="-9" width="96" height="18" rx="3" fill="#f2b440" stroke="#e6edf3" stroke-width="1.5"/>
     <rect x="84" y="-9" width="12" height="18" fill="#f26d6d" stroke="#e6edf3" stroke-width="1.5"/>
     <path d="M0 -9 L-22 0 L0 9 Z" fill="#e8cfa4" stroke="#e6edf3" stroke-width="1.5"/>

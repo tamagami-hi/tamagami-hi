@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+  <title id="t">How I work</title>
+  <desc id="d">A cycle in six steps. I draw the blueprint and write the plan. Coding agents build each task on its own worktree, and reviewer agents check the diff and the evidence. One queue tests every commit on the latest main before it lands. Releases go to a test stack, then live, and what the alerts show feeds the next blueprint.</desc>
+  <defs>
+    <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="29" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#e6edf3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .flow{stroke-dasharray:6 6;animation:flow 1.4s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-24}}
+      @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="498" rx="18" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <g class="m" font-size="16" fill="#8b9bb0">
+    <circle cx="265" cy="31" r="6" fill="#f2b440"/><text x="279" y="37">I design</text>
+    <circle cx="394" cy="31" r="6" fill="#6cb6ff"/><text x="408" y="37">agents build</text>
+    <circle cx="561" cy="31" r="6" fill="#b392f0"/><text x="575" y="37">agents review</text>
+    <circle cx="738" cy="31" r="6" fill="#56d364"/><text x="752" y="37">the pipeline checks</text>
+  </g>
+  <g filter="url(#sk)" fill="#0d131b" stroke-width="2.2" stroke-linejoin="round">
+    <rect x="30" y="64" width="360" height="170" rx="14" stroke="#f2b440"/>
+    <rect x="420" y="64" width="360" height="170" rx="14" stroke="#f2b440"/>
+    <rect x="810" y="64" width="360" height="170" rx="14" stroke="#6cb6ff"/>
+    <rect x="810" y="300" width="360" height="170" rx="14" stroke="#b392f0"/>
+    <rect x="420" y="300" width="360" height="170" rx="14" stroke="#56d364"/>
+    <rect x="30" y="300" width="360" height="170" rx="14" stroke="#56d364"/>
+  </g>
+  <g fill="none" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" filter="url(#sk)">
+    <path class="flow" d="M392 149H414" marker-end="url(#ah)"/>
+    <path class="flow" d="M782 149H804" marker-end="url(#ah)"/>
+    <path class="flow" d="M990 236V294" marker-end="url(#ah)"/>
+    <path class="flow" d="M808 385H786" marker-end="url(#ah)"/>
+    <path class="flow" d="M418 385H396" marker-end="url(#ah)"/>
+    <path class="flow" d="M210 298V240" marker-end="url(#ah)" stroke="#f2b440"/>
+  </g>
+  <text class="m" x="224" y="274" font-size="15" fill="#f2b440">next version</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" filter="url(#sk)">
+    <g transform="translate(56 88)" stroke="#f2b440">
+      <rect x="0" y="0" width="60" height="48" rx="4"/>
+      <rect x="8" y="9" width="18" height="12" rx="2"/><rect x="34" y="27" width="18" height="12" rx="2"/>
+      <path d="M26 15C32 15 38 19 40 26"/>
+    </g>
+    <g transform="translate(446 86)" stroke="#f2b440">
+      <rect x="6" y="0" width="46" height="54" rx="4"/>
+      <rect x="13" y="10" width="8" height="8" rx="1"/><rect x="13" y="24" width="8" height="8" rx="1"/><rect x="13" y="38" width="8" height="8" rx="1"/>
+      <path d="M26 14H44M26 28H44M26 42H40"/><path d="M14 14l3 3l5 -6M14 28l3 3l5 -6"/>
+    </g>
+    <g transform="translate(836 88)" stroke="#6cb6ff">
+      <rect x="0" y="2" width="46" height="30" rx="4"/><rect x="14" y="18" width="46" height="30" rx="4" fill="#0d131b"/>
+      <path d="M21 29l5 4l-5 4M30 38H38"/>
+    </g>
+    <g transform="translate(836 324)" stroke="#b392f0">
+      <circle cx="24" cy="24" r="17"/><path d="M36 36L54 54"/><path d="M16 24l6 6l10 -12"/>
+    </g>
+    <g transform="translate(446 326)" stroke="#56d364">
+      <path d="M0 8C20 8 22 26 38 26H62M0 46C20 46 22 26 38 26"/><circle cx="38" cy="26" r="4" fill="#56d364"/>
+    </g>
+    <g transform="translate(56 326)" stroke="#56d364">
+      <path d="M0 28H14L20 12L28 46L34 20L40 28H62"/>
+    </g>
+  </g>
+  <g class="t" font-size="28" font-weight="700" fill="#e6edf3">
+    <text x="136" y="126"><tspan fill="#f2b440">1</tspan> Blueprint</text>
+    <text x="526" y="126"><tspan fill="#f2b440">2</tspan> Plan</text>
+    <text x="916" y="126"><tspan fill="#6cb6ff">3</tspan> Build</text>
+    <text x="916" y="362"><tspan fill="#b392f0">4</tspan> Review</text>
+    <text x="526" y="362"><tspan fill="#56d364">5</tspan> Land</text>
+    <text x="136" y="362"><tspan fill="#56d364">6</tspan> Ship &amp; watch</text>
+  </g>
+  <g class="m" font-size="18" fill="#8b9bb0">
+    <text x="56" y="186">services, data flow and</text><text x="56" y="212">every screen, drawn first</text>
+    <text x="446" y="186">each decision with its</text><text x="446" y="212">reason, rules and tests</text>
+    <text x="836" y="186">agents build each task</text><text x="836" y="212">on its own worktree</text>
+    <text x="836" y="422">reviewer agents check</text><text x="836" y="448">the diff and the evidence</text>
+    <text x="446" y="422">one queue; every commit</text><text x="446" y="448">tested on the latest main</text>
+    <text x="56" y="422">test stack, then live;</text><text x="56" y="448">alerts shape the next plan</text>
+  </g>
+</svg>

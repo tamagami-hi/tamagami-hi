@@ -3,12 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Rahul Kumar · Rust engineer for market data, backtesting and execution">
+  <img src="assets/banner.svg" width="100%" alt="Rahul Kumar · system design, Rust and AI workflows">
 </p>
 
 <p align="center">
-  I build software for Indian options markets: capturing the option chain, replaying sessions,<br>
-  testing strategies and reconciling orders with a broker.
+  I design systems and then build them, mostly in Rust, TypeScript and Python.
 </p>
 
 <p align="center">
@@ -36,6 +35,39 @@
   <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
 </p>
 
+<h2 align="center">What I do</h2>
+
+<p align="center">
+  <b>I design before I build.</b> Each system starts as a drawing: the services, how data moves between them,<br>
+  every screen, and what should happen when something fails halfway through.
+</p>
+
+<p align="center">
+  <b>Then I build it.</b> Rust for the parts that have to be fast and correct, TypeScript for the apps people use,<br>
+  Python for analysis, all running on Linux servers I set up myself.
+</p>
+
+<h2 align="center">How I work</h2>
+
+<p align="center">
+  <img src="assets/workflow.svg" width="100%" alt="How I work: I draw the blueprint and write the plan; coding agents build each task on its own worktree; reviewer agents check the diff and the evidence; one queue tests every commit on the latest main; releases go to a test stack, then live, and the alerts shape the next plan">
+</p>
+
+<p align="center">
+  The architecture and the plan are mine. Coding agents build to that plan, other agents review their work,<br>
+  and nothing lands until its tests pass on the latest main. I built <a href="https://github.com/tamagami-hi/tally">Tally</a> to run this cycle.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Codex-412991?style=flat-square" alt="Codex">
+  <img src="https://img.shields.io/badge/Kiro-7B3FE4?style=flat-square" alt="Kiro">
+  <img src="https://img.shields.io/badge/opencode-1E1E1E?style=flat-square&logo=opencode&logoColor=white" alt="opencode">
+  <img src="https://img.shields.io/badge/Kimi%20CLI-1A1A1A?style=flat-square&logo=moonshotai&logoColor=white" alt="Kimi CLI">
+  <img src="https://img.shields.io/badge/Gemini%20CLI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini CLI">
+  <img src="https://img.shields.io/badge/MCP-1A1A1A?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+</p>
+
 <h2 align="center">Things I've built</h2>
 
 <p align="center"><sub>Each card sketches the one question a project answers. Click a card to open its repository.</sub></p>
@@ -56,23 +88,6 @@
 <p align="center">
   <img src="assets/ml.svg" width="49%" alt="Exit models: labels from my own exit rule only teach imitation, and a later profit peak is not known at decision time; data split in time order">
   <img src="assets/inference.svg" width="49%" alt="Inference with OpenVINO from Rust: one request at a time for latency, four in flight for throughput">
-</p>
-
-<h2 align="center">Built with AI agents</h2>
-
-<p align="center">
-  I direct coding agents as builders and reviewers,<br>
-  and keep their tasks, checks and landings in one ledger with <a href="https://github.com/tamagami-hi/tally">Tally</a>.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/Codex-412991?style=flat-square" alt="Codex">
-  <img src="https://img.shields.io/badge/Kiro-7B3FE4?style=flat-square" alt="Kiro">
-  <img src="https://img.shields.io/badge/opencode-1E1E1E?style=flat-square&logo=opencode&logoColor=white" alt="opencode">
-  <img src="https://img.shields.io/badge/Kimi%20CLI-1A1A1A?style=flat-square&logo=moonshotai&logoColor=white" alt="Kimi CLI">
-  <img src="https://img.shields.io/badge/Gemini%20CLI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini CLI">
-  <img src="https://img.shields.io/badge/MCP-1A1A1A?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP">
 </p>
 
 <h2 align="center">GitHub stats</h2>
