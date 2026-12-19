@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
   <title id="t">Away from the keyboard</title>
-  <desc id="d">A desk by a night window. Outside: mountains with a temple on the peak, a trekking trail, a plane, the moon and a constellation. On the desk: a telescope, a sketchbook and pencil, a pan of food on a burner, a laptop with an AI chat and a command prompt, a bubbling flask, a circuit board, a globe, a phone on a stand, headphones, a mug and a stack of books, with a small drone hovering over the desk. On the wall: a comic strip with anime eyes, the scales of justice, a growth chart, an atom, a shelf of manga and a framed wave sketch. Under the desk: two small servers with blinking lights. On the floor: a dumbbell and a backpack.</desc>
+  <desc id="d">A desk by a night window. Outside: mountains with a temple on the peak, a trekking trail, a plane, the moon and a constellation. On the desk: a telescope, a sketchbook and pencil, a pan of food on a burner, a laptop with an AI chat and a command prompt, a bubbling flask, a circuit board, a globe, a phone on a stand, headphones, a mug and a stack of books, with a small drone hovering over the desk. On the wall: a comic strip with anime eyes, the scales of justice, a growth chart, an atom, a shelf of manga and a framed wave sketch. Under the desk: two small servers below the laptop, and a dog and a cat resting face to face. On the floor: a dumbbell and a backpack.</desc>
   <defs>
     <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
       <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="31" result="n"/>
@@ -25,7 +25,7 @@
       @media (prefers-reduced-motion:reduce){.tw,.steam,.bub,.blink{animation:none}}
     </style>
   </defs>
-  <rect x="1" y="1" width="1198" height="438" rx="18" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="498" rx="18" fill="#111821" stroke="#263241" stroke-width="1.5"/>
 
   <g clip-path="url(#win)">
     <rect x="640" y="34" width="530" height="270" fill="url(#sky)"/>
@@ -195,19 +195,42 @@
   </g>
   <circle class="blink" cx="560" cy="246" r="1.8" fill="#56d364"/>
 
-  <path d="M600 360C600 350 560 350 520 344" fill="none" stroke="#3a4757" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M400 358C400 352 398 348 398 343" fill="none" stroke="#3a4757" stroke-width="2.2" stroke-linecap="round"/>
   <g filter="url(#sk)" stroke="#e6edf3" stroke-width="1.8" stroke-linejoin="round">
-    <rect x="566" y="358" width="42" height="64" rx="4" fill="#1a2330"/>
-    <rect x="616" y="366" width="42" height="56" rx="4" fill="#1a2330"/>
-    <path d="M574 370H600M574 378H600M574 386H600M624 378H650M624 386H650M624 394H650" stroke="#3a4757" stroke-width="2"/>
+    <rect x="354" y="358" width="42" height="64" rx="4" fill="#1a2330"/>
+    <rect x="404" y="366" width="42" height="56" rx="4" fill="#1a2330"/>
+    <path d="M362 370H388M362 378H388M362 386H388M412 378H438M412 386H438M412 394H438" stroke="#3a4757" stroke-width="2"/>
   </g>
   <g fill="#3a4757">
-    <circle cx="576" cy="402" r="1.6"/><circle cx="583" cy="402" r="1.6"/><circle cx="590" cy="402" r="1.6"/><circle cx="597" cy="402" r="1.6"/>
-    <circle cx="576" cy="409" r="1.6"/><circle cx="583" cy="409" r="1.6"/><circle cx="590" cy="409" r="1.6"/><circle cx="597" cy="409" r="1.6"/>
-    <circle cx="626" cy="406" r="1.6"/><circle cx="633" cy="406" r="1.6"/><circle cx="640" cy="406" r="1.6"/><circle cx="647" cy="406" r="1.6"/>
+    <circle cx="364" cy="402" r="1.6"/><circle cx="371" cy="402" r="1.6"/><circle cx="378" cy="402" r="1.6"/><circle cx="385" cy="402" r="1.6"/>
+    <circle cx="364" cy="409" r="1.6"/><circle cx="371" cy="409" r="1.6"/><circle cx="378" cy="409" r="1.6"/><circle cx="385" cy="409" r="1.6"/>
+    <circle cx="414" cy="406" r="1.6"/><circle cx="421" cy="406" r="1.6"/><circle cx="428" cy="406" r="1.6"/><circle cx="435" cy="406" r="1.6"/>
   </g>
-  <circle class="blink" cx="600" cy="414" r="2.2" fill="#56d364"/><circle class="blink" style="animation-duration:.7s" cx="592" cy="414" r="2" fill="#f2b440"/>
-  <circle class="blink" style="animation-delay:.5s" cx="650" cy="414" r="2.2" fill="#56d364"/><circle class="blink" style="animation-duration:.9s" cx="642" cy="414" r="2" fill="#f2b440"/>
+  <circle class="blink" cx="388" cy="414" r="2.2" fill="#56d364"/><circle class="blink" style="animation-duration:.7s" cx="380" cy="414" r="2" fill="#f2b440"/>
+  <circle class="blink" style="animation-delay:.5s" cx="438" cy="414" r="2.2" fill="#56d364"/><circle class="blink" style="animation-duration:.9s" cx="430" cy="414" r="2" fill="#f2b440"/>
+
+  <g transform="translate(730 424) scale(1.25) translate(-730 -424)">
+  <g filter="url(#sk)" stroke="#e6edf3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M572 410C552 414 544 402 552 394" fill="none" stroke-width="2.2"/>
+    <ellipse cx="624" cy="405" rx="54" ry="17" fill="#c98f4a"/>
+    <ellipse cx="588" cy="404" rx="20" ry="15" fill="#c98f4a"/>
+    <rect x="672" y="413" width="24" height="9" rx="4.5" fill="#c98f4a"/>
+    <rect x="690" y="415" width="26" height="8" rx="4" fill="#c98f4a"/>
+    <ellipse cx="680" cy="400" rx="21" ry="16" fill="#c98f4a"/>
+    <ellipse cx="700" cy="408" rx="13" ry="8" fill="#e0b27a"/>
+    <path d="M667 388C657 394 657 410 666 415C671 408 673 397 667 388Z" fill="#8a5a2b"/>
+    <path d="M682 398q4 3 8 0" fill="none" stroke="#111821" stroke-width="1.8"/>
+    <ellipse cx="826" cy="406" rx="42" ry="16" fill="#8b9bb0"/>
+    <path d="M866 410C882 414 880 426 852 424C826 422 806 424 794 420" fill="none" stroke-width="2.4"/>
+    <ellipse cx="796" cy="418" rx="9" ry="4.5" fill="#8b9bb0"/>
+    <path d="M768 392L770 378L780 389ZM784 388L792 376L796 391Z" fill="#8b9bb0"/>
+    <circle cx="782" cy="400" r="15" fill="#8b9bb0"/>
+    <path d="M771 400q3 2.5 6 0M785 400q3 2.5 6 0" fill="none" stroke="#111821" stroke-width="1.6"/>
+    <path d="M770 406L756 403M770 408L756 410" fill="none" stroke-width="1.2"/>
+  </g>
+  <circle cx="709" cy="405" r="3" fill="#111821"/>
+  <path d="M778 405l2 2l2-2Z" fill="#f26d6d"/>
+  </g>
 
   <g filter="url(#sk)" stroke="#e6edf3" stroke-width="1.8" stroke-linejoin="round">
     <rect x="182" y="405" width="96" height="6" rx="2" fill="#8b9bb0"/>
@@ -218,4 +241,5 @@
     <rect x="1058" y="398" width="28" height="16" rx="4" fill="none"/>
     <path d="M1064 366Q1072 354 1080 366" fill="none"/>
   </g>
+  <text class="t" x="40" y="470" font-size="26" font-weight="700" fill="#e6edf3">Same curiosity, different desk.</text>
 </svg>

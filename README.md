@@ -113,7 +113,7 @@
 <h2 align="center">Away from the keyboard</h2>
 
 <p align="center">
-  <img src="assets/hobbies.svg" width="100%" alt="Away from the keyboard: art, cooking, anime, comics, tech gadgets, tech experiments, LLMs, law, business research, science, astronomy, travel, mountains, temples and the gym, drawn as one desk by a night window">
+  <img src="assets/hobbies.svg" width="100%" alt="Away from the keyboard: art, cooking, anime, comics, tech gadgets, tech experiments, LLMs, law, business research, science, astronomy, travel, mountains, temples and the gym, drawn as one desk by a night window, with two small servers and a dog and a cat resting under it">
 </p>
 
 <p align="center"><sub>art · cooking · anime · comics · tech gadgets · tech experiments · LLMs · law · business research<br>science · astronomy · travel · mountains · temples · gym</sub></p>
