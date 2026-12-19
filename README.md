@@ -53,6 +53,11 @@
   <a href="https://github.com/tamagami-hi/boe_monitor"><img src="assets/monitoring.svg" width="49%" alt="Monitoring: up, but the worker metrics are gone"></a>
 </p>
 
+<p align="center">
+  <img src="assets/ml.svg" width="49%" alt="Exit models: labels from my own exit rule only teach imitation, and a later profit peak is not known at decision time; data split in time order">
+  <img src="assets/inference.svg" width="49%" alt="Inference with OpenVINO from Rust: one request at a time for latency, four in flight for throughput">
+</p>
+
 <h2 align="center">Built with AI agents</h2>
 
 <p align="center">
