@@ -2,11 +2,31 @@
 
 **Rust software engineer · Market data, backtesting and execution systems · India**
 
-[![Rust](https://img.shields.io/badge/Rust-232323?style=flat-square&logo=rust&logoColor=white)](https://github.com/tamagami-hi/strategy_xspace)
-[![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)](https://github.com/tamagami-hi/market_data_dwndr)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/tamagami-hi/tally)
-[![Linux](https://img.shields.io/badge/Linux-384454?style=flat-square&logo=linux&logoColor=white)](https://github.com/tamagami-hi/boe_monitor)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/tamagami-hi/boe_app)
+<p align="center">
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Rust-232323?style=flat-square&logo=rust&logoColor=white" alt="Rust"></a>
+  <a href="https://github.com/tamagami-hi/blackbox_trage"><img src="https://img.shields.io/badge/Tokio-232323?style=flat-square&logo=tokio&logoColor=white" alt="Tokio"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Axum-232323?style=flat-square" alt="Axum"></a>
+  <a href="https://github.com/tamagami-hi/market_data_dwndr"><img src="https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://github.com/tamagami-hi/market_data_dwndr"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"></a>
+  <a href="https://github.com/tamagami-hi/market_data_dwndr"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Polars-0075FF?style=flat-square&logo=polars&logoColor=white" alt="Polars"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Apache%20Arrow-3C4A64?style=flat-square&logo=apachearrow&logoColor=white" alt="Apache Arrow"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white" alt="Parquet"></a>
+  <a href="https://github.com/tamagami-hi/tally"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="https://github.com/tamagami-hi/boe_app"><img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React"></a>
+  <a href="https://github.com/tamagami-hi/boe_app"><img src="https://img.shields.io/badge/Fastify-222222?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"></a>
+  <a href="https://github.com/tamagami-hi/boe_app"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square" alt="XGBoost">
+  <img src="https://img.shields.io/badge/OpenVINO-2F2F8F?style=flat-square" alt="OpenVINO">
+  <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Linux-384454?style=flat-square&logo=linux&logoColor=white" alt="Linux"></a>
+  <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Bash-41633D?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"></a>
+  <a href="https://github.com/tamagami-hi/tally"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"></a>
+  <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"></a>
+  <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+</p>
 
 I build software for Indian options markets. My work starts with recording the option chain as it changes and goes through replaying trading sessions, testing strategies and reconciling orders with a broker.
 
