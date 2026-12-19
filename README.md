@@ -38,13 +38,13 @@
 <h2 align="center">What I do</h2>
 
 <p align="center">
-  <b>I design before I build.</b> Each system starts as a drawing: its services, how data moves between them,<br>
-  every screen, and what should happen when something fails halfway through.
+  I design and build software systems end to end. Work starts with the architecture and the data model,<br>
+  then moves into backend services, data pipelines and the applications that sit on top of them.
 </p>
 
 <p align="center">
-  <b>Then I build it.</b> I write the software in Rust, TypeScript and Python, from the data pipelines<br>
-  and storage formats underneath to the apps people use, and run it on Linux servers I set up myself.
+  I work mainly in Rust, TypeScript and Python, and I deploy and monitor these systems<br>
+  on Linux infrastructure that I manage myself.
 </p>
 
 <h2 align="center">How I work</h2>
@@ -54,9 +54,9 @@
 </p>
 
 <p align="center">
-  The architecture and the plan come first, and they are mine. From there, software development runs<br>
-  as an agent workflow I designed: one task per worktree, code review against the plan,<br>
-  and nothing merged until its tests pass on the latest main. <a href="https://github.com/tamagami-hi/tally">Tally</a> is the tool I built to run it.
+  Each project starts with an architecture and a written plan. Implementation then runs through<br>
+  an agent workflow I designed: AI coding agents work on scoped tasks, every change is reviewed<br>
+  against the plan, and nothing is merged until it passes its tests. I built <a href="https://github.com/tamagami-hi/tally">Tally</a> to coordinate it.
 </p>
 
 <p align="center">
