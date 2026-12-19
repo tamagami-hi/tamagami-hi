@@ -94,8 +94,8 @@
 <h2 align="center">GitHub stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tamagami-hi&show_icons=true&bg_color=111821&title_color=e6edf3&text_color=8b9bb0&icon_color=6cb6ff&border_color=263241&border_radius=14" height="175" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamagami-hi&layout=compact&bg_color=111821&title_color=e6edf3&text_color=8b9bb0&icon_color=6cb6ff&border_color=263241&border_radius=14" height="175" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=tamagami-hi&show_icons=true&bg_color=111821&title_color=e6edf3&text_color=8b9bb0&icon_color=6cb6ff&border_color=263241&border_radius=14" width="380" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamagami-hi&layout=compact&bg_color=111821&title_color=e6edf3&text_color=8b9bb0&icon_color=6cb6ff&border_color=263241&border_radius=14&card_width=395&langs_count=6" width="380" alt="Most used languages">
 </p>
 
 <p align="center">
