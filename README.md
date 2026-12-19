@@ -10,8 +10,7 @@
   <a href="https://github.com/tamagami-hi/market_data_dwndr"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"></a>
   <a href="https://github.com/tamagami-hi/market_data_dwndr"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"></a>
   <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Polars-0075FF?style=flat-square&logo=polars&logoColor=white" alt="Polars"></a>
-  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Apache%20Arrow-3C4A64?style=flat-square&logo=apachearrow&logoColor=white" alt="Apache Arrow"></a>
-  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white" alt="Parquet"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Arrow%20%C2%B7%20Parquet-3C4A64?style=flat-square&logo=apachearrow&logoColor=white" alt="Arrow and Parquet"></a>
   <a href="https://github.com/tamagami-hi/tally"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
   <a href="https://github.com/tamagami-hi/boe_app"><img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React"></a>
   <a href="https://github.com/tamagami-hi/boe_app"><img src="https://img.shields.io/badge/Fastify-222222?style=flat-square&logo=fastify&logoColor=white" alt="Fastify"></a>
