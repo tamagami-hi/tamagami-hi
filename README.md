@@ -91,7 +91,7 @@
   <img src="assets/inference.svg" width="49%" alt="Inference with OpenVINO from Rust: one request at a time for latency, four in flight for throughput">
 </p>
 <p align="center">
-  <img src="assets/hardware.svg" width="49%" alt="Server build: processor, memory, NVMe drive and power supply, each chosen by hand">
+  <img src="assets/hardware.svg" width="49%" alt="Server build: processor, memory, NVMe drive and power supply, selected for the workload">
   <img src="assets/provisioning.svg" width="49%" alt="Provisioning: Linux and Docker on bare metal behind a default-deny firewall, open only to public traffic over TLS, internal apps through Access and admin through Tailscale, with about 99.9% uptime a month">
 </p>
 
