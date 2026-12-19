@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t d">
-  <title id="t">Provisioning: closed by default</title>
+  <title id="t">Provisioning: secured and kept running</title>
   <desc id="d">A server stack from bare metal up: Linux with Docker, then internal and public apps. A default-deny firewall stands in front of it with three openings: public traffic over TLS, internal apps through Cloudflare Access and administration through Tailscale. Everything else is blocked. A strip of thirty green day bars shows about 99.9% uptime a month.</desc>
   <defs>
     <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
@@ -54,6 +54,6 @@
   <g fill="#56d364" opacity="0.85"><rect x="24" y="222" width="6" height="14" rx="1.5"/><rect x="32" y="222" width="6" height="14" rx="1.5"/><rect x="40" y="222" width="6" height="14" rx="1.5"/><rect x="48" y="222" width="6" height="14" rx="1.5"/><rect x="56" y="222" width="6" height="14" rx="1.5"/><rect x="64" y="222" width="6" height="14" rx="1.5"/><rect x="72" y="222" width="6" height="14" rx="1.5"/><rect x="80" y="222" width="6" height="14" rx="1.5"/><rect x="88" y="222" width="6" height="14" rx="1.5"/><rect x="96" y="222" width="6" height="14" rx="1.5"/><rect x="104" y="222" width="6" height="14" rx="1.5"/><rect x="112" y="222" width="6" height="14" rx="1.5"/><rect x="120" y="222" width="6" height="14" rx="1.5"/><rect x="128" y="222" width="6" height="14" rx="1.5"/><rect x="136" y="222" width="6" height="14" rx="1.5"/><rect x="144" y="222" width="6" height="14" rx="1.5"/><rect x="152" y="222" width="6" height="14" rx="1.5"/><rect x="160" y="222" width="6" height="14" rx="1.5"/><rect x="168" y="222" width="6" height="14" rx="1.5"/><rect x="176" y="222" width="6" height="14" rx="1.5"/><rect x="184" y="222" width="6" height="14" rx="1.5"/><rect x="192" y="222" width="6" height="14" rx="1.5"/><rect x="200" y="222" width="6" height="14" rx="1.5"/><rect x="208" y="222" width="6" height="14" rx="1.5"/><rect x="216" y="222" width="6" height="14" rx="1.5"/><rect x="224" y="222" width="6" height="14" rx="1.5"/><rect x="232" y="222" width="6" height="14" rx="1.5"/><rect x="240" y="222" width="6" height="14" rx="1.5"/><rect x="248" y="222" width="6" height="14" rx="1.5"/></g>
   <rect class="live" x="256" y="222" width="6" height="14" rx="1.5" fill="#56d364"/>
   <text class="m" x="456" y="234" font-size="12" fill="#56d364" text-anchor="end">~99.9% uptime a month</text>
-  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Closed by default.</text>
+  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Secured and kept running.</text>
   <text class="t" x="24" y="294" font-size="16" fill="#8b9bb0">Provisioning · Linux, firewall, tunnels, Docker</text>
 </svg>
