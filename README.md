@@ -24,7 +24,7 @@
   <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"></a>
   <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"></a>
   <a href="https://github.com/tamagami-hi/boe_monitor"><img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"></a>
-  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+  <a href="https://github.com/tamagami-hi/strategy_xspace"><img src="https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
 </p>
 
 I build software for Indian options markets. My work starts with recording the option chain as it changes and goes through replaying trading sessions, testing strategies and reconciling orders with a broker.
