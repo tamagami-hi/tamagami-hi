@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t d">
+  <title id="t">StrategySpace: which came first?</title>
+  <desc id="d">One one-minute candle with a stop and a target. Path A reaches the target first, path B the stop. Both paths fit the same open, high, low and close.</desc>
+  <defs>
+    <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .ink{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="318" rx="14" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <text class="m" x="24" y="38" font-size="14" font-weight="700" letter-spacing="2" fill="#8b9bb0">01 / BACKTESTING</text>
+  <path d="M24 50H456" stroke="#263241" stroke-width="1.5"/>
+  <g class="ink" filter="url(#sk)">
+    <path d="M40 86H456" stroke="#56d364" stroke-width="1.8" stroke-dasharray="7 6"/>
+    <path d="M40 177H456" stroke="#f26d6d" stroke-width="1.8" stroke-dasharray="7 6"/>
+    <path d="M70 72V212" stroke="#e6edf3" stroke-width="2.4"/>
+    <rect x="58" y="128" width="24" height="14" rx="2" stroke="#56d364" stroke-width="2.4" fill="#56d36433"/>
+    <path d="M140 142L230 72L320 212L410 128" stroke="#6cb6ff" stroke-width="2.6"/>
+    <path d="M140 142L230 212L320 72L410 128" stroke="#b392f0" stroke-width="2.6"/>
+  </g>
+  <circle cx="212" cy="86" r="8" fill="none" stroke="#56d364" stroke-width="2.6"/>
+  <circle cx="185" cy="177" r="8" fill="none" stroke="#f26d6d" stroke-width="2.6"/>
+  <circle cx="140" cy="142" r="4" fill="#e6edf3"/>
+  <circle cx="410" cy="128" r="4" fill="#e6edf3"/>
+  <circle r="5" fill="#6cb6ff"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear" path="M140 142L230 72L320 212L410 128"/></circle>
+  <circle r="5" fill="#b392f0"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.8;1" calcMode="linear" path="M140 142L230 212L320 72L410 128"/></circle>
+  <text class="m" x="100" y="78" font-size="13" fill="#56d364">target ₹108</text>
+  <text class="m" x="100" y="197" font-size="13" fill="#f26d6d">stop ₹95</text>
+  <text class="m" x="230" y="63" font-size="15" font-weight="700" fill="#6cb6ff" text-anchor="middle">A</text>
+  <text class="m" x="230" y="233" font-size="15" font-weight="700" fill="#b392f0" text-anchor="middle">B</text>
+  <text class="m" x="70" y="233" font-size="12" fill="#8b9bb0" text-anchor="middle">1m candle</text>
+  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Which came first?</text>
+  <text class="t" x="24" y="294" font-size="16" fill="#8b9bb0">StrategySpace · Rust options backtesting</text>
+</svg>

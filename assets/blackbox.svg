@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t d">
+  <title id="t">BlackBox: recover a half-filled box</title>
+  <desc id="d">A four-leg box spread with three legs filled and one unknown after a restart. The engine replays its journal, then cancels working orders, unwinds ended ones and holds what it cannot confirm.</desc>
+  <defs>
+    <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="9" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .q{animation:q 1.4s ease-in-out infinite}
+      .spin{transform-origin:249px 70px;animation:spin 4s linear infinite}
+      @keyframes q{50%{opacity:.25}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){.q,.spin{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="318" rx="14" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <text class="m" x="24" y="38" font-size="14" font-weight="700" letter-spacing="2" fill="#8b9bb0">03 / EXECUTION</text>
+  <path d="M24 50H456" stroke="#263241" stroke-width="1.5"/>
+  <g filter="url(#sk)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+    <rect x="24" y="68" width="170" height="28" rx="7" stroke="#3a4757" fill="#0d131b"/>
+    <rect x="24" y="102" width="170" height="28" rx="7" stroke="#3a4757" fill="#0d131b"/>
+    <rect x="24" y="136" width="170" height="28" rx="7" stroke="#3a4757" fill="#0d131b"/>
+    <rect x="24" y="170" width="170" height="28" rx="7" stroke="#f2b440" stroke-dasharray="6 4" fill="#0d131b"/>
+    <path d="M194 82C208 82 210 130 222 130M194 116C208 116 210 130 222 130M194 150C208 150 210 132 222 132M194 184C208 184 210 134 222 134" stroke="#3a4757"/>
+    <rect x="222" y="88" width="54" height="88" rx="6" stroke="#e6edf3" fill="#0d131b"/>
+    <path d="M232 106H266M232 122H266M232 138H266" stroke="#8b9bb0"/>
+    <path d="M232 154H266" stroke="#f2b440" stroke-dasharray="4 4"/>
+    <path d="M276 132C290 132 290 92 304 92M276 132H304M276 132C290 132 290 172 304 172" stroke="#3a4757"/>
+    <rect x="304" y="78" width="152" height="28" rx="14" stroke="#6cb6ff"/>
+    <rect x="304" y="118" width="152" height="28" rx="14" stroke="#b392f0"/>
+    <rect x="304" y="158" width="152" height="28" rx="14" stroke="#f2b440"/>
+  </g>
+  <g class="spin" fill="none" stroke="#f2b440" stroke-width="2.2" stroke-linecap="round">
+    <path d="M257 70A8 8 0 1 1 249 62"/><path d="M249 57L254 62L249 67" stroke-linejoin="round"/>
+  </g>
+  <g class="m" font-size="13" fill="#e6edf3">
+    <text x="36" y="87">BUY  CE 24,800</text><text x="36" y="121">SELL CE 25,000</text>
+    <text x="36" y="155">BUY  PE 25,000</text><text x="36" y="189">SELL PE 24,800</text>
+  </g>
+  <g fill="none" stroke="#56d364" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M172 82l4 4l8 -9"/><path d="M172 116l4 4l8 -9"/><path d="M172 150l4 4l8 -9"/>
+  </g>
+  <text class="m q" x="180" y="190" font-size="16" font-weight="700" fill="#f2b440" text-anchor="middle">?</text>
+  <text class="m" x="249" y="194" font-size="12" fill="#8b9bb0" text-anchor="middle">journal</text>
+  <g class="m" font-size="12" text-anchor="middle">
+    <text x="380" y="96" fill="#6cb6ff">working → cancel</text>
+    <text x="380" y="136" fill="#b392f0">ended → unwind</text>
+    <text x="380" y="176" fill="#f2b440">unknown → hold</text>
+  </g>
+  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Recover a half-filled box.</text>
+  <text class="t" x="24" y="294" font-size="16" fill="#8b9bb0">BlackBox · Rust execution engine for box spreads</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Client portal: never guess a paisa</title>
+  <desc id="d">A fictional fund: the itemised values add up to one paisa less than the recorded value, so the app shows the breakdown as preparing instead of guessing where the paisa belongs.</desc>
+  <defs>
+    <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="13" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .t{font-family:ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .sh{animation:sh 1.8s ease-in-out infinite}
+      .sh2{animation-delay:.3s}.sh3{animation-delay:.6s}
+      .d{animation:d 1.6s ease-in-out infinite}
+      @keyframes sh{50%{opacity:.35}}
+      @keyframes d{50%{opacity:.45}}
+      @media (prefers-reduced-motion:reduce){.sh,.d{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="478" height="318" rx="14" fill="#111821" stroke="#263241" stroke-width="1.5"/>
+  <text class="m" x="24" y="38" font-size="14" font-weight="700" letter-spacing="2" fill="#8b9bb0">05 / FINTECH</text>
+  <path d="M24 50H456" stroke="#263241" stroke-width="1.5"/>
+  <g class="t" font-size="15" fill="#8b9bb0">
+    <text x="36" y="94">SIP</text><text x="36" y="122">One-time</text>
+    <text x="36" y="160">Sum</text><text x="36" y="186">Recorded</text>
+  </g>
+  <g class="m" font-size="15" fill="#e6edf3" text-anchor="end">
+    <text x="262" y="94">₹75,000.00</text><text x="262" y="122">₹49,999.99</text>
+    <text x="262" y="160">₹1,24,999.99</text><text x="262" y="186">₹1,25,000.00</text>
+  </g>
+  <g filter="url(#sk)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 136H262" stroke="#8b9bb0" stroke-width="1.8"/>
+    <rect class="d" x="150" y="198" width="112" height="24" rx="12" stroke="#f26d6d" stroke-width="2"/>
+    <rect x="310" y="62" width="130" height="168" rx="18" stroke="#e6edf3" stroke-width="2.2" fill="#0d131b"/>
+    <path d="M362 72H388" stroke="#8b9bb0" stroke-width="3"/>
+    <rect x="324" y="116" width="102" height="22" rx="11" stroke="#f2b440" stroke-width="1.8"/>
+  </g>
+  <text class="m d" x="206" y="214" font-size="12" fill="#f26d6d" text-anchor="middle">off by ₹0.01</text>
+  <text class="t" x="324" y="104" font-size="12" font-weight="600" fill="#e6edf3">Fund breakdown</text>
+  <g fill="none" stroke="#f2b440" stroke-width="1.6" stroke-linejoin="round"><path d="M335 121H343L335 133H343Z"/></g>
+  <text class="m" x="384" y="131" font-size="12" fill="#f2b440" text-anchor="middle">preparing</text>
+  <g fill="#263241">
+    <rect class="sh" x="324" y="152" width="100" height="8" rx="4"/>
+    <rect class="sh sh2" x="324" y="170" width="78" height="8" rx="4"/>
+    <rect class="sh sh3" x="324" y="188" width="90" height="8" rx="4"/>
+  </g>
+  <text class="t" x="24" y="266" font-size="26" font-weight="700" fill="#e6edf3">Never guess a paisa.</text>
+  <text class="t" x="24" y="294" font-size="16" fill="#8b9bb0">Client portal · web and Android, ledger-backed</text>
+</svg>
