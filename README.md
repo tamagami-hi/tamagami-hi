@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Rahul Kumar · system design, Rust and AI workflows">
+  <img src="assets/banner.svg" width="100%" alt="Rahul Kumar · architecture, data pipelines and agent workflows">
 </p>
 
 <p align="center">
@@ -38,24 +38,25 @@
 <h2 align="center">What I do</h2>
 
 <p align="center">
-  <b>I design before I build.</b> Each system starts as a drawing: the services, how data moves between them,<br>
+  <b>I design before I build.</b> Each system starts as a drawing: its services, how data moves between them,<br>
   every screen, and what should happen when something fails halfway through.
 </p>
 
 <p align="center">
-  <b>Then I build it.</b> Rust for the parts that have to be fast and correct, TypeScript for the apps people use,<br>
-  Python for analysis, all running on Linux servers I set up myself.
+  <b>Then I build it.</b> I write the software in Rust, TypeScript and Python, from the data pipelines<br>
+  and storage formats underneath to the apps people use, and run it on Linux servers I set up myself.
 </p>
 
 <h2 align="center">How I work</h2>
 
 <p align="center">
-  <img src="assets/workflow.svg" width="100%" alt="How I work: I draw the blueprint and write the plan; coding agents build each task on its own worktree; reviewer agents check the diff and the evidence; one queue tests every commit on the latest main; releases go to a test stack, then live, and the alerts shape the next plan">
+  <img src="assets/workflow.svg" width="100%" alt="How I work: the blueprint and the plan come first; software development runs as an agent workflow, one task per worktree; code review against the plan and the test evidence; one queue tests every commit on the latest main; releases go to a test stack, then live, and the alerts shape the next plan">
 </p>
 
 <p align="center">
-  The architecture and the plan are mine. Coding agents build to that plan, other agents review their work,<br>
-  and nothing lands until its tests pass on the latest main. I built <a href="https://github.com/tamagami-hi/tally">Tally</a> to run this cycle.
+  The architecture and the plan come first, and they are mine. From there, software development runs<br>
+  as an agent workflow I designed: one task per worktree, code review against the plan,<br>
+  and nothing merged until its tests pass on the latest main. <a href="https://github.com/tamagami-hi/tally">Tally</a> is the tool I built to run it.
 </p>
 
 <p align="center">

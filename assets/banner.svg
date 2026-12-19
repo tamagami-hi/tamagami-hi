@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t d">
   <title id="t">Rahul Kumar</title>
-  <desc id="d">System designer, Rust developer and AI workflow engineer. A hand-drawn architecture blueprint: web and Android clients, an API, an engine, a queue and PostgreSQL, with a pencil and a note about the next version.</desc>
+  <desc id="d">Architecture, data pipelines and agent workflows. A hand-drawn architecture blueprint: web and Android clients, an API, an engine, a queue and PostgreSQL, with a pencil and a note about the next version.</desc>
   <defs>
     <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
       <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="n"/>
@@ -30,7 +30,7 @@
   <text class="t" x="64" y="122" font-size="58" font-weight="700" fill="#e6edf3">Rahul Kumar</text>
   <rect class="cur" x="420" y="78" width="4" height="50" fill="#f2b440"/>
   <path d="M66 140 C160 132 290 146 404 136" fill="none" stroke="#f2b440" stroke-width="3" stroke-linecap="round" filter="url(#sk)"/>
-  <text class="m" x="66" y="182" font-size="20" fill="#8b9bb0">system design · rust · ai workflows</text>
+  <text class="m" x="66" y="182" font-size="20" fill="#8b9bb0">architecture · data pipelines · agent workflows</text>
   <text class="t" x="66" y="222" font-size="18" fill="#8b9bb0">The drawing comes first. The code follows it.</text>
   <rect x="660" y="34" width="500" height="212" rx="10" fill="url(#grid)" stroke="#1f2a37"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
   <title id="t">How I work</title>
-  <desc id="d">A cycle in six steps. I draw the blueprint and write the plan. Coding agents build each task on its own worktree, and reviewer agents check the diff and the evidence. One queue tests every commit on the latest main before it lands. Releases go to a test stack, then live, and what the alerts show feeds the next blueprint.</desc>
+  <desc id="d">A cycle in six steps. The blueprint and the plan come first. Software development then runs as an agent workflow, one task per worktree, with code review against the plan and the test evidence. One queue tests every commit on the latest main before it lands. Releases go to a test stack, then live, and the alerts shape the next plan.</desc>
   <defs>
     <filter id="sk" x="-5%" y="-5%" width="110%" height="110%">
       <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="29" result="n"/>
@@ -19,10 +19,10 @@
   </defs>
   <rect x="1" y="1" width="1198" height="498" rx="18" fill="#111821" stroke="#263241" stroke-width="1.5"/>
   <g class="m" font-size="16" fill="#8b9bb0">
-    <circle cx="265" cy="31" r="6" fill="#f2b440"/><text x="279" y="37">I design</text>
-    <circle cx="394" cy="31" r="6" fill="#6cb6ff"/><text x="408" y="37">agents build</text>
-    <circle cx="561" cy="31" r="6" fill="#b392f0"/><text x="575" y="37">agents review</text>
-    <circle cx="738" cy="31" r="6" fill="#56d364"/><text x="752" y="37">the pipeline checks</text>
+    <circle cx="250" cy="31" r="6" fill="#f2b440"/><text x="264" y="37">system design</text>
+    <circle cx="427" cy="31" r="6" fill="#6cb6ff"/><text x="441" y="37">agent workflow</text>
+    <circle cx="613" cy="31" r="6" fill="#b392f0"/><text x="627" y="37">code review</text>
+    <circle cx="771" cy="31" r="6" fill="#56d364"/><text x="785" y="37">delivery pipeline</text>
   </g>
   <g filter="url(#sk)" fill="#0d131b" stroke-width="2.2" stroke-linejoin="round">
     <rect x="30" y="64" width="360" height="170" rx="14" stroke="#f2b440"/>
@@ -69,7 +69,7 @@
   <g class="t" font-size="28" font-weight="700" fill="#e6edf3">
     <text x="136" y="126"><tspan fill="#f2b440">1</tspan> Blueprint</text>
     <text x="526" y="126"><tspan fill="#f2b440">2</tspan> Plan</text>
-    <text x="916" y="126"><tspan fill="#6cb6ff">3</tspan> Build</text>
+    <text x="916" y="126"><tspan fill="#6cb6ff">3</tspan> Develop</text>
     <text x="916" y="362"><tspan fill="#b392f0">4</tspan> Review</text>
     <text x="526" y="362"><tspan fill="#56d364">5</tspan> Land</text>
     <text x="136" y="362"><tspan fill="#56d364">6</tspan> Ship &amp; watch</text>
@@ -77,8 +77,8 @@
   <g class="m" font-size="18" fill="#8b9bb0">
     <text x="56" y="186">services, data flow and</text><text x="56" y="212">every screen, drawn first</text>
     <text x="446" y="186">each decision with its</text><text x="446" y="212">reason, rules and tests</text>
-    <text x="836" y="186">agents build each task</text><text x="836" y="212">on its own worktree</text>
-    <text x="836" y="422">reviewer agents check</text><text x="836" y="448">the diff and the evidence</text>
+    <text x="836" y="186">software development as</text><text x="836" y="212">an agent workflow per task</text>
+    <text x="836" y="422">code review against the</text><text x="836" y="448">plan and the test evidence</text>
     <text x="446" y="422">one queue; every commit</text><text x="446" y="448">tested on the latest main</text>
     <text x="56" y="422">test stack, then live;</text><text x="56" y="448">alerts shape the next plan</text>
   </g>
