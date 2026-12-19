@@ -116,4 +116,4 @@
   <img src="assets/hobbies.svg" width="100%" alt="Away from the keyboard: art, cooking, anime, comics, tech gadgets, tech experiments, LLMs, law, business and finance, science, astronomy, travel, mountains, temples and the gym, drawn as one desk by a night window, with two small servers and a dog and a cat resting under it">
 </p>
 
-<p align="center"><sub>art · cooking · anime · comics · tech gadgets · tech experiments · LLMs · law · business &amp; finance<br>science · astronomy · travel · mountains · temples · gym</sub></p>
+<p align="center"><sub>art · cooking · anime · comics · tech gadgets · tech experiments · LLMs · LAW · business &amp; finance<br>science · astronomy · travel · mountains · temples · gym</sub></p>
