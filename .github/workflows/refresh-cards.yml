@@ -1,0 +1,30 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Clear GitHub's saved copies of the streak and stats cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d)
+          gh api "repos/$GITHUB_REPOSITORY/readme" -H 'Accept: application/vnd.github.html' > "$work/readme.html"
+          grep -oE '<img[^>]+>' "$work/readme.html" \
+            | grep -E 'data-canonical-src="https://(streak-stats\.demolab\.com|github-readme-stats\.vercel\.app)/' \
+            | grep -oE 'https://camo\.githubusercontent\.com/[^"]+' | sort -u > "$work/cards.txt"
+          echo "Cards found: $(wc -l < "$work/cards.txt")"
+          while read -r card; do
+            curl -fsS --retry 3 -X PURGE "$card"
+            echo
+          done < "$work/cards.txt"
